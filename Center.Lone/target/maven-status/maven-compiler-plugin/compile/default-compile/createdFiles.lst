@@ -1,0 +1,10 @@
+com\lonePayment\service\LoanServiceImpl.class
+com\lonePayment\Application.class
+com\lonePayment\mapper\LoanMapper.class
+com\lonePayment\entity\Loan.class
+com\lonePayment\repo\LoanRepository.class
+com\lonePayment\dto\LoanRequestDto.class
+com\lonePayment\entity\BaseEntity.class
+com\lonePayment\service\LoanService.class
+com\lonePayment\controller\LoanController.class
+com\lonePayment\dto\LoanResponseDto.class
